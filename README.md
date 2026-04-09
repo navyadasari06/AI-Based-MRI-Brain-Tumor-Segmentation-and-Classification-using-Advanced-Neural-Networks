@@ -1,0 +1,2 @@
+# AI-Based-MRI-Brain-Tumor-Segmentation-and-Classification-using-Advanced-Neural-Networks
+This project develops an automated deep learning system to detect and analyze brain tumors from MRI images. Using a Residual-Attention U-Net model trained on BraTS data, it performs tumor segmentation and classifies glioma, meningioma, and pituitary tumors with high accuracy, supporting faster and reliable diagnosis.
